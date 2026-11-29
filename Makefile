@@ -1,4 +1,4 @@
-TOP      := basic
+TOP      := fpga_frame
 PART     := xc6slx16-ftg256-2
 
 SRC_DIR   := source
