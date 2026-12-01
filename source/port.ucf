@@ -1,0 +1,20 @@
+# ==============================================================================
+# Spartan-6 (xc6slx16-ftg256-2) Pin Constraints for fpga_frame
+# ==============================================================================
+
+# 50 MHz System Clock
+NET "CLK"   LOC = "T8"  | IOSTANDARD = LVCMOS33;
+NET "CLK"   TNM_NET = sys_clk_pin;
+TIMESPEC TS_sys_clk_pin = PERIOD sys_clk_pin 50000 kHz;
+
+# Push Buttons (Active-Low; external 10k pull-ups on board)
+NET "RESET" LOC = "L3"  | IOSTANDARD = LVCMOS33;
+NET "KEY1"  LOC = "C3"  | IOSTANDARD = LVCMOS33;
+
+# USB UART (CP2102GM) - 9600 8N1
+NET "RXD"   LOC = "C11" | IOSTANDARD = LVCMOS33;
+NET "TXD"   LOC = "D12" | IOSTANDARD = LVCMOS33;
+
+# User LEDs (Active-High: 1 = ON, 0 = OFF)
+NET "LED0"  LOC = "P4"  | IOSTANDARD = LVCMOS33;
+NET "LED1"  LOC = "N5"  | IOSTANDARD = LVCMOS33;

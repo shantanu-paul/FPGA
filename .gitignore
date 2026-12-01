@@ -1,0 +1,8 @@
+build/
+log/
+xsim.dir/
+*.vcd
+*.wdb
+*.log
+*.pb
+*.jou
